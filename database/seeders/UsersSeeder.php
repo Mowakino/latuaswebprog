@@ -1,0 +1,25 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use Illuminate\Database\Seeder;
+
+class UsersSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        \App\Models\User::create([
+            'name' => 'Admin',
+            'email' => 'admin1@gmail.com',
+            'phone' => '08123456789',
+            'role' => 'admin',
+            'password' => \Illuminate\Support\Facades\Hash::make('password123'),
+        ]);
+
+    }
+
+}
